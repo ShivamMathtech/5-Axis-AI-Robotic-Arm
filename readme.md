@@ -83,7 +83,7 @@ PCA9685 Servo Driver
 
 # 🔌 Circuit Diagram
 
-![Circuit Diagram](hardware/circuit_diagram/robotic_arm_circuit.png)
+![Circuit Diagram](arm_exp.png)
 
 ---
 
@@ -311,13 +311,13 @@ The dashboard provides:
 
 ## Robotic Arm
 
-![Robotic Arm](docs/images/robotic_arm.png)
+![Robotic Arm](arm_exp.png)
 
 ---
 
 ## AI Workflow
 
-![AI Workflow](docs/images/ai_workflow.png)
+![AI Workflow](workflow.png)
 
 ---
 
