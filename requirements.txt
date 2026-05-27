@@ -1,0 +1,9 @@
+torch
+opencv-python
+ultralytics
+fastapi
+uvicorn
+pyserial
+numpy
+pandas
+mediapipe
